@@ -1,5 +1,7 @@
 # Red Bit Growth Lab
 
+**[Open the live TLE case study](https://redbit-tle.pages.dev/)** · [Try the challenge](https://redbit-tle.pages.dev/#challenge) · [Explore the content studio](https://redbit-tle.pages.dev/#studio)
+
 **From Wrong Answer to Right Community.** An independent social media portfolio by [@RedBit_sunny](https://x.com/RedBit_sunny), built around a campaign proposal for TLE Eliminators.
 
 ![Red Bit campaign homepage with the playable challenge entry point](review/desktop.png)
@@ -45,6 +47,10 @@ For browser tests, install the matching Chromium build with `npx playwright inst
 - The skeleton illustration was generated for this pitch. Other graphics use original layout, typography and copy. The locally installed free font families are Anton, Space Grotesk and IBM Plex Mono. The source PNG lives in review/wa.png. Run `node tools/render.mjs` with Chromium and the bundled FFmpeg binary to regenerate the assets locally. No external media service is needed for a rebuild.
 
 ## Cloudflare Pages handoff
+
+The campaign is live at [redbit-tle.pages.dev](https://redbit-tle.pages.dev/). GitHub stores the reusable source. Pages serves a separately uploaded static release. Pushing documentation changes does not redeploy the site.
+
+On 22 December 2026 the live desktop and mobile Chromium checks passed, including video playback. All 27 public files matched the local build byte for byte. The six external links returned HTTP 200 at verification time. See [the final application drafts](creative/release-posts.md).
 
 The [Pages configuration](wrangler.jsonc) uses the project name `redbit-tle`. Run `npm run build` and use only the contents of `dist` for [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/). Keep the source repository and publication approvals separate. No functions or runtime secrets are needed.
 
