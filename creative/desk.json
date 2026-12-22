@@ -1,0 +1,68 @@
+{
+  "replies": [
+    [
+      "“Passed samples. WA on test 2.”",
+      "Test 2 has requested a smaller witness. Can you get it down to three numbers?"
+    ],
+    [
+      "“I got AC and I have no idea why.”",
+      "Quick, interview the code before it forgets too. Which line are you scared to delete?"
+    ],
+    [
+      "“I spent an hour on a missing equals sign.”",
+      "That’s an expensive pixel. Keep the input where both sides tie. It’s your new regression test."
+    ],
+    [
+      "“Everyone solved B except me.”",
+      "The people still on B are busy being quiet. Where did you get stuck, the idea or the loop?"
+    ],
+    [
+      "“I read the editorial. Does it count?”",
+      "Count it as reading. Tomorrow, give yourself a blank editor and see which line comes back first."
+    ]
+  ],
+  "posts": [
+    [
+      "Before the round",
+      "Three tabs open. The contest, the rules and a calculator I’ll use exclusively to check how much time I’ve wasted. What’s your pre-round ritual?"
+    ],
+    [
+      "During · no spoilers",
+      "The most dangerous sentence in a contest is “I’ll clean up those variable names later.”\\n\\nGood luck in there. Keep the replies problem-free until discussion opens."
+    ],
+    [
+      "After discussion opens",
+      "Post-contest lost and found is open. Drop the smallest test that proved you wrong. Include what you expected and what happened. I’ll try to shrink one more digit off it."
+    ],
+    [
+      "CP-31 · restart",
+      "Lost your streak? You can keep the part where you learned something. Pick one untouched CP-31 problem near your last comfortable rating. Leave tomorrow-you a comment explaining the first idea that failed."
+    ],
+    [
+      "CP Digest · graphs",
+      "If your hand can trace DFS but your code loses its place, draw the stack next to the graph. Then try CP Digest’s iterative DFS walkthrough. Watch what you have to remember when recursion stops doing it for you."
+    ]
+  ],
+  "playbook": [
+    [
+      "Before · 15 min",
+      "Check contest rules and end time. Queue a spoiler-free ritual. Confirm a technical reviewer and keep an evergreen meme ready if the round moves."
+    ],
+    [
+      "During · 10 min",
+      "Keep problem details, hints and standings out of replies. Ask people to remove spoilers. Route account issues to existing support without collecting IDs or DMs."
+    ],
+    [
+      "After · 45 min",
+      "Wait for permitted discussion. Post a tested input, ask for a trace, then give a full reveal after 45 minutes. Pin corrections. Ask permission before highlighting a solver."
+    ],
+    [
+      "Trend check · 5 min",
+      "Can a solver get it without the trending screenshot? Is the joke on our code? If either answer is no, pass. For a scoreboard outage, verify the official update first and hold the jokes."
+    ],
+    [
+      "Next shift · 10 min",
+      "Answer the oldest unanswered question first. Log distinct attempts, hide abuse under moderator rules and follow up after 48 hours. No takers? Publish the worked example without inventing a reply."
+    ]
+  ]
+}

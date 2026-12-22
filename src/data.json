@@ -1,0 +1,283 @@
+{
+  "calendar": [
+    {
+      "day": "1",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "Break my greedy (X01 + X02)",
+      "host_action": "Coin challenge. Log attempts before the reveal.",
+      "watch": "Reasoned attempts",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "2",
+      "time_IST": "19:00",
+      "channel": "Instagram + X",
+      "asset": "Five green ticks (R1 Reel / Pre-round X ritual if scheduled)",
+      "host_action": "Film paper coins. Ask which test belongs in the file.",
+      "watch": "Saves",
+      "reveal_IST": ""
+    },
+    {
+      "day": "3",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "New coin drawer (X03 + answer)",
+      "host_action": "Reply under X01 with the new drawer.",
+      "watch": "Returning explainers",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "4",
+      "time_IST": "19:00",
+      "channel": "Instagram",
+      "asset": "The first failure (C1 six-slide coin carousel)",
+      "host_action": "Ask for competing payments. Hold answer until reveal.",
+      "watch": "Reasoned comments",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "5",
+      "time_IST": "19:00",
+      "channel": "Discord",
+      "asset": "How did you test it? (Coin debrief)",
+      "host_action": "Which amount did you try first and what made you pick it? Hide solutions with spoiler tags.",
+      "watch": "Explanations",
+      "reveal_IST": ""
+    },
+    {
+      "day": "6",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "The missing equals sign (X04 meme / Meme 01 lost equals)",
+      "host_action": "Reply to a debugging story with a question about the final index.",
+      "watch": "Bug stories",
+      "reveal_IST": ""
+    },
+    {
+      "day": "7",
+      "time_IST": "19:00",
+      "channel": "YouTube + X",
+      "asset": "Where did you get stuck? (Community poll / Meme 02 interview)",
+      "host_action": "Where did your last upsolve stall? Idea / proof / code / time. Record week 1 snapshot.",
+      "watch": "Votes",
+      "reveal_IST": ""
+    },
+    {
+      "day": "8",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "The missing window (X05 + X06)",
+      "host_action": "Post missing window and reveal the skipped start.",
+      "watch": "Reasoned attempts",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "9",
+      "time_IST": "19:00",
+      "channel": "Instagram",
+      "asset": "Trace the last index (C2 carousel)",
+      "host_action": "Invite one regression test per reader.",
+      "watch": "Saves",
+      "reveal_IST": ""
+    },
+    {
+      "day": "10",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "One legal window (X05 + 48h)",
+      "host_action": "Reply under X05 with k = n and reveal.",
+      "watch": "Returning explainers",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "11",
+      "time_IST": "19:00",
+      "channel": "YouTube + X",
+      "asset": "Where did nine go? (R2 Short / CP Digest DFS post on X)",
+      "host_action": "Pin the one-window test after the initial replies.",
+      "watch": "Explanations",
+      "reveal_IST": ""
+    },
+    {
+      "day": "12",
+      "time_IST": "12:30",
+      "channel": "LinkedIn",
+      "asset": "A useful help request (L1)",
+      "host_action": "Ask for a useful trace. Reply with a specific follow-up.",
+      "watch": "Trace examples",
+      "reveal_IST": ""
+    },
+    {
+      "day": "13",
+      "time_IST": "19:00",
+      "channel": "Discord + X",
+      "asset": "Integer division (One Line clinic / Meme 03 debug output)",
+      "host_action": "Integer inputs 5 and 2. In C++ why does double x = 5 / 2 give 2? Show a fix.",
+      "watch": "Valid fixes",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "14",
+      "time_IST": "19:00",
+      "channel": "Discord + X",
+      "asset": "Division debrief (Thread recap / Meme 04 upsolve receipt)",
+      "host_action": "5 / 2 uses integer division before assignment. Use 5.0 / 2 for 2.5. Review week 2 and prepare fruit tokens.",
+      "watch": "Corrections",
+      "reveal_IST": ""
+    },
+    {
+      "day": "15",
+      "time_IST": "19:00",
+      "channel": "X + Discord",
+      "asset": "The expensive second glass (P1 P2 P5)",
+      "host_action": "Open separate fruit prompts simultaneously. Reveal in both threads.",
+      "watch": "Attempts by channel",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "16",
+      "time_IST": "19:00",
+      "channel": "Instagram",
+      "asset": "How many glasses? (P3 Stories)",
+      "host_action": "Run the glass count poll. Link the B chapter.",
+      "watch": "Votes and taps",
+      "reveal_IST": ""
+    },
+    {
+      "day": "17",
+      "time_IST": "19:00",
+      "channel": "Discord + YouTube",
+      "asset": "A third fruit (P5 follow-up + P4)",
+      "host_action": "Post the six-fruit variant. Release Short after reveal at 20:15.",
+      "watch": "Returners and tie answers",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "18",
+      "time_IST": "12:30",
+      "channel": "LinkedIn",
+      "asset": "Prove the swap (P6)",
+      "host_action": "Teach the swap proof. Ask for another safe exchange.",
+      "watch": "Proof replies",
+      "reveal_IST": ""
+    },
+    {
+      "day": "19",
+      "time_IST": "19:00",
+      "channel": "YouTube",
+      "asset": "What if the price changes? (P7 comment)",
+      "host_action": "Add the practice stop under the original replay if authorized. Reply with the tie.",
+      "watch": "Correct totals",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "20",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "Stack rent (Meme 05)",
+      "host_action": "Ask which function keeps adding frames. Save X07 for a tie-breaking discussion.",
+      "watch": "Examples",
+      "reveal_IST": ""
+    },
+    {
+      "day": "21",
+      "time_IST": "19:00",
+      "channel": "Discord + X",
+      "asset": "The hardest step in B (Review thread / Spoiler-free live X note if scheduled)",
+      "host_action": "Which part of B needed a second look? Choosing fruit / stopping / equality. Review week 3.",
+      "watch": "Distinct responses",
+      "reveal_IST": ""
+    },
+    {
+      "day": "22",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "The shortest meeting trap (X08 + X09)",
+      "host_action": "Ask which meeting to book. Reveal the exchange proof.",
+      "watch": "Reasoned attempts",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "23",
+      "time_IST": "19:00",
+      "channel": "Instagram",
+      "asset": "How to make room (C3 carousel)",
+      "host_action": "Ask about cleanup on the same schedule.",
+      "watch": "Explanations",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "24",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "One minute for cleanup (X08 + 48h)",
+      "host_action": "Use the changed meeting times in the reply bank.",
+      "watch": "Returning explainers",
+      "reveal_IST": "19:45"
+    },
+    {
+      "day": "25",
+      "time_IST": "19:00",
+      "channel": "YouTube",
+      "asset": "One room, three sessions (R3 Short)",
+      "host_action": "Use the original three meetings. Ask for the cleanup result.",
+      "watch": "Correct explanations",
+      "reveal_IST": ""
+    },
+    {
+      "day": "26",
+      "time_IST": "19:00",
+      "channel": "Instagram + X",
+      "asset": "The calendar remix (R3 Reel / After-round X lost and found when permitted)",
+      "host_action": "Use the same master with a still cover and a one-minute spacer.",
+      "watch": "Saves",
+      "reveal_IST": ""
+    },
+    {
+      "day": "27",
+      "time_IST": "12:30",
+      "channel": "LinkedIn",
+      "asset": "A three-evening reset (L2)",
+      "host_action": "Offer a restart plan and CP-31 link. Ask for a personal checkpoint.",
+      "watch": "Specific plans",
+      "reveal_IST": ""
+    },
+    {
+      "day": "28",
+      "time_IST": "19:00",
+      "channel": "Discord",
+      "asset": "First observation (Practice room)",
+      "host_action": "Choose one unattempted CP-31 task. Share your first defensible observation without spoilers. Review week 4.",
+      "watch": "Observations",
+      "reveal_IST": ""
+    },
+    {
+      "day": "29",
+      "time_IST": "19:00",
+      "channel": "X",
+      "asset": "Restart without a streak (X10 / CP-31 restart promotion as reply)",
+      "host_action": "Open the restart invitation. Ask for one failing condition.",
+      "watch": "Specific plans",
+      "reveal_IST": ""
+    },
+    {
+      "day": "30",
+      "time_IST": "19:00",
+      "channel": "Discord",
+      "asset": "What survived coding? (Monthly close)",
+      "host_action": "Return to day 28. Which observation survived coding? Name one idea to retry next month. Close provisional log.",
+      "watch": "Returning explainers",
+      "reveal_IST": ""
+    }
+  ],
+  "pieces": [
+    "X challenge · Day 15\n\n\nFruit worth 2, 3, 6 and 8 points. Eat each fresh for its value or trade any two for a glass worth 10. Each fruit can be used once.\n\nMy plan is two glasses. Beat my score and tell me which fruit you’d keep.\n\nInspired by Codeforces 2292B.",
+    "X reveal · 45 minutes later\n\n\nOne glass wins. Juice 2 and 3. Keep 6 and 8.\n\nZero glasses = 19\nOne = 10 + 6 + 8 = 24\nTwo = 20\n\nThe second glass costs 14 to earn 10.\n\nTLE’s Round 1138 walkthrough starts B here https://www.youtube.com/watch?v=_14kvGVStpc&t=2024s",
+    "Instagram Stories · Day 16\n\n1. Overhead photo of four numbered paper circles. Copy — “Eat each for its number of points. Trade any two for 10 instead. No reuse. What earns the most?” Poll options — “0 glasses / 1 glass / 2 glasses”.\n2. Slide 2 and 3 under a paper cup. Copy — “I paid 5 for 10. I’m keeping 6 and 8. Total 24.”\n3. Put a price tag reading 14 on the remaining pair. Copy — “Would you pay 14 for 10?” Add a link sticker labeled “Watch problem B” pointing to the timestamp above. Footer on all three — “Practice from CF 2292B”.",
+    "YouTube Short · Day 17 · 24 seconds\n\nTitle The second glass loses four points | CF 2292B\n\n0–4 · Two cups marked 10. Pull the second away. · “I can score more by making less juice.”\n4–9 · Set out 2, 3, 6, 8. Write “fresh = 19”. · “Eat these for their points, or trade any two for ten.”\n9–15 · Cover the two smallest. Write “10 + 6 + 8”. · “Two and three cost five. One glass gets me to twenty-four.”\n15–20 · Hold 6 and 8 over the second cup. Freeze. · “The next glass costs fourteen. I’d lose four.”\n20–24 · Show 19, 24, 20. Circle 24. · “What price makes that second trade a tie?”\n\nDescription — “Try it before the walkthrough. Based on Codeforces 2292B. TLE Eliminators, Round 1138, B at 33:44. https://www.youtube.com/watch?v=_14kvGVStpc&t=2024s”\n\nPinned answer — “14 points per glass. Then one glass plus 6 and 8 ties two glasses at 28.”",
+    "Discord practice thread · Day 15 and Day 17\n\nOpening message — “Round 1138 B, kitchen table edition. Fresh values 2, 3, 6, 8. Each pair you consume makes one 10-point glass. You can eat the rest for their values. What score can you defend? Put the arithmetic in spoiler tags. Ask someone else why their second trade is worth it.”\n\n45-minute reply — “||24. Trade 2 and 3, keep 6 and 8. Two glasses earn 20 and fresh gives 19.||”\n\nSame thread, 48 hours later — “New batch. Fresh values 1, 2, 4, 5, 7, 9. Each glass now uses three fruits and earns 16. Maximize total points. Which fruit stays on the table? Explain your stopping rule in one sentence.”\n\n45-minute reply — “||Keep 5, 7 and 9. Fresh gives 28. One glass gives 16 + 21 = 37. Two give 32. The next three cost more than 16.||”",
+    "LinkedIn · Day 18\n\n\n“Sort the array” is the part of a greedy solution I find least interesting.\n\nHere’s the question I’d ask in a mock interview instead.\n\nFour fruits are worth 2, 3, 6 and 8 points if eaten fresh. Any two can become one glass worth 10. You can use each fruit once.\n\nWhy is it safe to start with the cheapest pair?\n\nSuppose I juice the 8 and keep the 2. Swap them. The glass still earns 10, and the fruit on my plate just went up by 6.\n\nKeep making that exchange and, for a fixed number of glasses, the cheapest fruits end up in the blender.\n\nNow I have a different question. How many glasses?\n\nThe first adds 5 points. The second loses 4. I stop at one.\n\nThat’s the sentence I’d want to hear before seeing the code. What exchange makes your choice safe?\n\nAdapted from Codeforces 2292B. TLE’s walkthrough of B starts at 33:44.\nhttps://www.youtube.com/watch?v=_14kvGVStpc&t=2024s",
+    "YouTube replay comment · Day 19\n\n\n33:44 • Problem B practice stop\n\nBefore watching, try fresh values [2, 3, 6, 8], two fruits per glass, 10 points per glass. Write down your score for 0, 1 and 2 glasses.\n\nAfter watching, try 14 points per glass. Can two different choices both be optimal?\n\nReply with the two totals and the line where your loop handles equality.\n\n\nHost answer — “One and two glasses both give 28 at price 14. Stopping or taking the zero-gain trade gives the same score.”"
+  ]
+}

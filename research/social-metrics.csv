@@ -1,0 +1,16 @@
+platform,scope,audience_label,observed_posts,window_or_sample,views,likes,median_views,median_likes,confidence,observed_IST,source_url,notes
+YouTube,brand,63 thousand subscribers,44,90d minimum,65609,846,1139,13.5,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/videos,All three tabs combined per post-analysis.csv
+YouTube,brand,,21,last 30d observed,,,,,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,19 streams and two videos or 4.9 posts per week
+YouTube,streams,,30,Nov 12 to Dec 22,53097,622,1617,19.5,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,Tab capped at 30
+YouTube,Codeforces,,9,stream sample,27195,308,3036,32,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,Subset
+YouTube,Leetcode,,9,stream sample,14019,177,1646,20,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,Subset
+YouTube,CodeChef,,6,stream sample,7507,91,1222,13.5,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,Subset
+YouTube,AtCoder,,6,stream sample,4376,46,724,8,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/streams,Subset
+YouTube,videos,,13,90d,6978,63,463,4,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/videos,Prime previews
+YouTube,Shorts,,1,90d,5534,161,5534,161,High,2026-12-22,https://www.youtube.com/@TLE_Eliminators/shorts,Single case
+X,brand,6.5K followers,22,Oct 10 to Dec 17 inferred,,,,,Low,2026-12-22,https://www.teapaw.org/TLE_Eliminators,6 December entries and 1 November and 15 October including possible replies
+X,founder,127K followers,2,Dec 19 context only,,,,,Low,2026-12-22,https://www.xitter.cf/Priyansh_31Dec,Partial index
+LinkedIn,company,43056 followers,6,latest index ages 3d to 2mo,,,,,Medium,2026-12-22,https://in.linkedin.com/company/tle-eliminators,Three within four weeks of crawl
+LinkedIn,company,41962 followers,10,archival crawl only,,,,,Medium,2026-12-22,https://in.linkedin.com/company/tle-eliminators,Do not calculate growth from incompatible caches
+Instagram,brand,,,,,,,,High,2026-12-22,https://www.instagram.com/tle_eliminators/,Link verified only
+Discord,linked destinations,,,,,,,,High,2026-12-22,https://linktr.ee/tleeliminators,No membership or cadence assessed

@@ -1,0 +1,24 @@
+{
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@types/node": "^22.20.8",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "name": "red-bit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "biome lint src/main.ts",
+    "test": "python creative/verify.py && python tools/data.py && node tools/test.mjs",
+    "preview": "vite preview",
+    "check": "tsc --noEmit"
+  }
+}
