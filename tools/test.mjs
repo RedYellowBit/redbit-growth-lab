@@ -6,7 +6,7 @@ const live=process.env.REVIEW_URL
 if(live)assert(/^https:\/\/[a-z0-9-]+\.pages\.dev\/?$/.test(live))
 const server=live?null:await preview({preview:{host:'127.0.0.1',port:4197,strictPort:true}})
 const url=live||'http://127.0.0.1:4197/'
-const output=live?'review/live/':'review/'
+const output=live?'review/live/':'review/rebuilt/'
 fs.mkdirSync(output,{recursive:true})
 const browser=await chromium.launch()
 try{

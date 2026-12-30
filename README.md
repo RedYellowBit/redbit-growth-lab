@@ -23,6 +23,21 @@ The site runs on TypeScript and Vite. It has no backend, tracking scripts or log
 
 Start from a copy of this case, keeping the original intact. [The agent handoff](AGENTS.md) maps the research, scripts, assets, technical checks and release steps. Replace the audience assumptions and evidence first. Update the content, links and checks together before publishing under a new identity.
 
+## How the site gets its data
+
+```mermaid
+flowchart LR
+  A[Sampled stream counters] --> B[Python checks and export]
+  C[Calendar and seven scripts] --> B
+  B --> D[Two CSV downloads]
+  B --> E[Checked-in data.json]
+  E --> F[Vite bundle]
+  V[visuals.json] --> F
+  F --> G[Browser quiz and calendar filters]
+```
+
+Run `python tools/data.py --check` before building. The check compares all three exports to their sources without rewriting them. This prevents tests from repairing stale files after Vite has already bundled them. The browser suite writes local screenshots to review/rebuilt/ so the original review images stay intact. Counts are a dated sample. The site has no live analytics feed.
+
 ## Local review
 
 Use Node 22.12+ and npm. Python 3.10+ runs the offline content checks. The production build consumes checked-in content and needs only Node and npm.

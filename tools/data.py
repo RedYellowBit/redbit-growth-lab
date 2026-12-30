@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,csv,re
+import json,csv,re,io,argparse
 from statistics import median
 root=Path(__file__).resolve().parents[1]
 def read(name):
@@ -17,9 +17,25 @@ assert len(pieces)==7
 pieces=[s.split('## Reviewer')[0].replace('~~~','').replace('**','').strip() for s in pieces]
 pieces[3]=re.sub(r'\|Time.*?\n\n',lambda m:'\n'.join(' · '.join(i.strip().split('|')[1:-1]) for i in m.group().strip().splitlines()[2:])+'\n\n',pieces[3],flags=re.S)
 out=dict(calendar=cal,pieces=pieces)
-(root/'src/data.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf8')
-with (root/'public/streams.csv').open('w',encoding='utf8',newline='') as f:
-    w=csv.DictWriter(f,fieldnames=list(a[0]))
-    w.writeheader()
-    w.writerows(a)
-(root/'public/calendar.csv').write_bytes((root/'creative/calendar.csv').read_bytes())
+buffer = io.StringIO(newline='')
+writer = csv.DictWriter(buffer, fieldnames=list(a[0]))
+writer.writeheader()
+writer.writerows(a)
+exports = {
+    'src/data.json': json.dumps(out, ensure_ascii=False, indent=2),
+    'public/streams.csv': buffer.getvalue(),
+    'public/calendar.csv': read('creative/calendar.csv'),
+}
+parser = argparse.ArgumentParser()
+parser.add_argument('--check', action='store_true', help='verify tracked exports without rewriting them')
+if parser.parse_args().check:
+    stale = [name for name, expected in exports.items()
+             if not (root / name).is_file() or read(name) != expected.replace('\r\n', '\n')]
+    if stale:
+        raise SystemExit('Stale exports: ' + ', '.join(stale) + '. Run python tools/data.py and rebuild.')
+else:
+    for name, text in exports.items():
+        if name == 'public/calendar.csv':
+            (root / name).write_bytes((root / 'creative/calendar.csv').read_bytes())
+        else:
+            (root / name).write_bytes(text.replace('\r\n', '\n').replace('\n', '\r\n').encode('utf8'))

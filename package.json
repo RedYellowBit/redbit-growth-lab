@@ -17,7 +17,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "lint": "biome lint src/main.ts",
-    "test": "python creative/verify.py && python tools/data.py && node tools/test.mjs",
+    "test": "python creative/verify.py && python tools/data.py --check && node tools/test.mjs",
     "preview": "vite preview",
     "check": "tsc --noEmit"
   }
